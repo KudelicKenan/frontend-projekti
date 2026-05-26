@@ -1,0 +1,47 @@
+.driver-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: 0.3s ease;
+}
+
+.driver-card:hover {
+    transform: translateY(-8px);
+}
+
+.driver-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.driver-card-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.driver-card h3 {
+    color: #111;
+    margin-bottom: 10px;
+}
+
+.driver-card p {
+    color: #666;
+    margin: 5px 0;
+}
+
+.driver-card button {
+    margin-top: 10px;
+    background: #e10600;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.driver-card button:hover {
+    background: #b30000;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FC Barcelona Squad Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>FC Barcelona Squad Manager</h1>
+    </header>
+
+    <section class="controls">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Pretraži igrača..."
+        >
+
+        <select id="positionFilter">
+            <option value="Sve">Sve pozicije</option>
+            <option value="Napadač">Napadač</option>
+            <option value="Vezni">Vezni</option>
+            <option value="Odbrana">Odbrana</option>
+            <option value="Golman">Golman</option>
+        </select>
+
+    </section>
+
+    <section class="add-player">
+
+        <input
+            type="text"
+            id="playerName"
+            placeholder="Ime igrača"
+        >
+
+        <input
+            type="text"
+            id="playerPosition"
+            placeholder="Pozicija"
+        >
+
+        <input
+            type="number"
+            id="playerNumber"
+            placeholder="Broj"
+        >
+
+        <button id="addPlayerBtn">
+            Dodaj igrača
+        </button>
+
+    </section>
+
+    <section class="api-section">
+
+        <button id="loadUsersBtn">
+            Učitaj korisnike (Fetch API)
+        </button>
+
+    </section>
+
+    <div id="info"></div>
+
+    <main id="squad-container"></main>
+
+    <footer>
+        Week 2 - Napredni Frontend
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
